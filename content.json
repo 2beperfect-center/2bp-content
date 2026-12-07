@@ -207,22 +207,19 @@
    ]
   }
  ],
- "videos": [
-  {
-   "teacher": "labban",
-   "title": "Pp",
-   "url": "https://www.youtube.com/live/ReiEIE8mK1s?si=M5Pbbfy8yVGedCqg"
-  },
-  {
-   "teacher": "shafei",
-   "title": "اختبار النشر",
-   "url": "https://youtu.be/TEST123"
-  }
- ],
+ "videos": [],
  "pdfs": [],
  "archive": {
   "teachers": [],
-  "videos": [],
+  "videos": [
+   {
+    "teacher": "labban",
+    "title": "Pp",
+    "url": "https://www.youtube.com/live/ReiEIE8mK1s?si=M5Pbbfy8yVGedCqg",
+    "archivedAt": "2026-12-07T23:16:15.358Z",
+    "_pos": 0
+   }
+  ],
   "pdfs": []
  },
  "updatedAt": "2026-12-08T00:55:00+02:00"
